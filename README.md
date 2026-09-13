@@ -2,53 +2,47 @@
   <h1>Hey there! 👋 I'm Ash</h1>
   
   <p>
-    <strong>11th grade | Self-taught developer | Aspiring CS/ML student in Germany</strong>
+    <strong>Bioengineering Student @ Polytech | Aspiring Neurotech & BCI Developer in Germany 🇩🇪</strong>
   </p>
 
   <img src="https://img.shields.io/badge/Open%20Source-%E2%9D%A4-red?style=for-the-badge&logo=open-source-initiative&logoColor=white" alt="Open Source Lover" />
-  <img src="https://img.shields.io/badge/Electron-🖥️-9cf?style=for-the-badge" alt="Electron" />
   <img src="https://img.shields.io/badge/Python-%2314354C?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/LLM%20%26%20AI-Exploring-blueviolet?style=for-the-badge" alt="AI Explorer" />
+  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+   <img src="https://img.shields.io/badge/LLM%20%26%20AI-Exploring-blueviolet?style=for-the-badge" alt="AI Explorer" />
 </div>
 
 ---
 
 ### 🚀 Quick bio
 
-- ⚡ **Fast learner:** Self-taught developer i pick up new technologies in days/weeks
-- 🛠️ **Problem solver:** Automation, bots, desktop apps, quality-of-life tools
-- 🔍 **Currently deep into:** LLMs / ML / Data Science /
-- 🌍 **Goal 2026–2027:** Get into a German university for Computer Science or Machine Learning
+- 🎓 **Current Status:** 1st-year Bioengineering & Health Informatics student at Polytech
+- ⚡ **Fast learner:** Self-taught developer picking up new technologies and engineering frameworks rapidly
+- 🛠️ **Problem solver:** Automation, desktop applications, data analysis, and QoL tools
+- 🔍 **Currently deep into:** Brain-Computer Interfaces (BCI), Neural Signal Processing & Bioengineering
+- 🌍 **Goal:** Transfer / Admission to a Bachelor's degree in Germany (Targeting NeurotechEU network) 🇩🇪
 
-### 🛠 Technologies I work with comfortably
+### 🛠 Technologies & Knowledge Base
 
-| Area                  | Core stack                        | 
-|-----------------------|-----------------------------------|
-| Desktop apps          | Electron, TypeScript, Node.js     | 
-| Automation & Scripts  | Python, Selenium                  |
+| Area                   | Core stack / Subjects                              | 
+|------------------------|----------------------------------------------------|
+| Programming            | Python, TypeScript, Node.js                        | 
+| Desktop & Automation   | Electron, Selenium                                 |
+| Domain Focus           | Bioengineering, Health Informatics, Neural Chips   |
 
 ### 🌟 Featured projects
 
-| Project              | Description                                                                 | Tech stack                     | Status                     |
-|----------------------|-----------------------------------------------------------------------------|--------------------------------|----------------------------|
-| [GameLauncher](https://github.com/Ash2sh/gameLauncher) | Beautiful desktop launcher for local + cloud games                          | Electron + TypeScript          | WIP         |
+| Project              | Description                                                                 | Tech stack                     | Status     |
+|----------------------|-----------------------------------------------------------------------------|--------------------------------|------------|
+| [GameLauncher](https://github.com/Ash2sh/gameLauncher) | Beautiful desktop launcher for local + cloud games                          | Electron + TypeScript          | WIP        |
 | [Scam Analyzer](https://github.com/Ash2sh/scam_annalyzer) | AI-powered voice call analyzer that detects scam patterns in real time     | Speech-to-Text + LLM classification | Prototype |
 
-### 🤝 Open Source & Contributing
+### 🤝 Open Source & Collaboration
 
-I'm **very eager** to make meaningful contributions to open-source projects.
+I am **very eager** to contribute to open-source projects, especially at the intersection of **software, data analysis, and biomedical engineering**.
 
-✅ What I already can / am learning:
-- Git flow (branch → PR → rebase / squash)
-- Writing clean PRs and good issues
-- Receiving & acting on code review feedback
-
-🔍 Looking for projects where I can help with:
-- good first issue / beginner-friendly labels
-- Documentation, small features, bug fixes, tests
-
-→ If you maintain a project and need an extra pair of hands — **feel free to reach out**!  
-→ Also open to mentorship / code reviews from more experienced developers.
+🔍 Open for:
+- Beginner-friendly issues (`good first issue`, documentation, bug fixes)
+- Collaborations on **BCI, EEG processing, or Neurotech** projects
+- Mentorship & code reviews from experienced developers
 
 ---
-
