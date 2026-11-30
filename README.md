@@ -33,6 +33,7 @@
 
 | Project              | Description                                                                 | Tech stack                     | Status     |
 |----------------------|-----------------------------------------------------------------------------|--------------------------------|------------|
+| [Kissa LoFi](https://github.com/Ash2sh/kissa-lofi) | low ram lofi player on rust              | Rust + egui | Alpha |
 | [GameLauncher](https://github.com/Ash2sh/gameLauncher) | Beautiful desktop launcher for local + cloud games                          | Electron + TypeScript          | WIP        |
 | [Scam Analyzer](https://github.com/Ash2sh/scam_annalyzer) | AI-powered voice call analyzer that detects scam patterns in real time     | Speech-to-Text + LLM classification | Prototype |
 
